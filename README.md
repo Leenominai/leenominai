@@ -7,7 +7,6 @@
 [![Русский](./assets/badges/ru.svg)](./README_RU.md)
 [![Telegram](./assets/badges/telegram.svg)](https://t.me/leenominai)
 [![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/leenominai)
-[![GitLab](./assets/badges/gitlab.svg)](https://gitlab.com/Leenominai)
 
 </div>
 
