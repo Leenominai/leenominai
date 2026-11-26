@@ -4,10 +4,10 @@
 
 **Тестирую финтех и блокчейн-продукты. Сам выпустил мобильное приложение от идеи до стора.**
 
-[![English](https://img.shields.io/badge/English-README-0A66C2?style=flat-square)](./README.md)
-[![Telegram](https://img.shields.io/badge/Telegram-@leenominai-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/leenominai)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-leenominai-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leenominai)
-[![GitLab](https://img.shields.io/badge/GitLab-Leenominai-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/Leenominai)
+[![English](./assets/badges/en.svg)](./README.md)
+[![Telegram](./assets/badges/telegram.svg)](https://t.me/leenominai)
+[![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/leenominai)
+[![GitLab](./assets/badges/gitlab.svg)](https://gitlab.com/Leenominai)
 
 </div>
 
@@ -25,8 +25,8 @@ QA-инженер с опытом 3+ лет и руководством кома
 
 **Бесплатное оффлайн-приложение для заботы о домашних животных.** Медкарта, прививки, кормление и лекарства с напоминаниями. Без аккаунта, без рекламы, без интернета — все данные остаются на телефоне.
 
-[![RuStore](https://img.shields.io/badge/RuStore-скачать-0077FF?style=for-the-badge)](https://www.rustore.ru/catalog/app/com.pettotec.app)
-[![Legal](https://img.shields.io/badge/Правовая_информация-555?style=for-the-badge)](https://leenominai.github.io/pet_app_legal/)
+[![RuStore](./assets/badges/rustore-ru.svg)](https://www.rustore.ru/catalog/app/com.pettotec.app)
+[![Legal](./assets/badges/legal-ru.svg)](https://leenominai.github.io/pet_app_legal/)
 
 - **Роль:** всё сам — идея и продукт, дизайн в Figma, разработка, тесты, юридические документы, публикация и поддержка
 - **Стек:** Flutter · Dart 3 · Drift (SQLite) · Provider · local notifications · fl_chart

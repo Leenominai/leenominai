@@ -4,10 +4,10 @@
 
 **I test fintech and blockchain products. I also built and shipped my own mobile app — from idea to store.**
 
-[![Русский](https://img.shields.io/badge/Русский-README-2EA44F?style=flat-square)](./README_RU.md)
-[![Telegram](https://img.shields.io/badge/Telegram-@leenominai-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/leenominai)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-leenominai-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leenominai)
-[![GitLab](https://img.shields.io/badge/GitLab-Leenominai-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/Leenominai)
+[![Русский](./assets/badges/ru.svg)](./README_RU.md)
+[![Telegram](./assets/badges/telegram.svg)](https://t.me/leenominai)
+[![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/leenominai)
+[![GitLab](./assets/badges/gitlab.svg)](https://gitlab.com/Leenominai)
 
 </div>
 
@@ -25,8 +25,8 @@ In 2026 I single-handedly built and released my own app, **Pettotec**. Now I loo
 
 **A free, offline-first pet care app.** Medical records, vaccinations, feeding and medication reminders. No account, no ads, no internet required — all data stays on the device.
 
-[![RuStore](https://img.shields.io/badge/RuStore-download-0077FF?style=for-the-badge)](https://www.rustore.ru/catalog/app/com.pettotec.app)
-[![Legal](https://img.shields.io/badge/Privacy_&_Terms-555?style=for-the-badge)](https://leenominai.github.io/pet_app_legal/)
+[![RuStore](./assets/badges/rustore-en.svg)](https://www.rustore.ru/catalog/app/com.pettotec.app)
+[![Legal](./assets/badges/legal-en.svg)](https://leenominai.github.io/pet_app_legal/)
 
 - **Role:** everything — product, Figma design, development, testing, legal documents, store publishing and support
 - **Stack:** Flutter · Dart 3 · Drift (SQLite) · Provider · local notifications · fl_chart
