@@ -61,18 +61,10 @@ QA-инженер с опытом 3+ лет и руководством кома
 | Тест-менеджмент | Jira, YouTrack, Sitechko |
 | Дополнительно | AI-assisted testing, анализ логов, блокчейн и криптопроекты |
 
-## 🛠 Ранние проекты
+## 🛠 До QA
 
-Учебные и тестовые проекты на Python после Яндекс Практикума.
-
-| Проект | Что это | Стек |
-|---|---|---|
-| [cash_machine](https://github.com/Leenominai/test_cash_machine) | API кассовых чеков с выгрузкой в PDF и QR-кодом | Django, DRF, Jinja2, pdfkit |
-| [filemanager](https://github.com/Leenominai/test_picasso) | Загрузка и асинхронная обработка файлов | Django, DRF, Celery |
-| [team-platform](https://github.com/Leenominai/team-platform2) | Управление командами, задачами и временем | Django, Docker |
-| ambassador_onboarding | Телеграм-бот для программы амбассадоров Яндекса (командный, код закрыт) | Aiogram, SQLAlchemy, Google API |
-
-Все репозитории — во вкладке [Repositories](https://github.com/Leenominai?tab=repositories).
+Учился бэкенд-разработке на Python в Яндекс Практикуме: Django, DRF, Celery, Docker, PostgreSQL.
+Этот опыт помогает в API-тестировании и разборе логов сервисов. Ранние проекты — во вкладке [Repositories](https://github.com/Leenominai?tab=repositories).
 
 ## 📬 Связаться
 

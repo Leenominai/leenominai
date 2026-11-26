@@ -61,18 +61,10 @@ In 2026 I single-handedly built and released my own app, **Pettotec**. Now I loo
 | Test management | Jira, YouTrack, Sitechko |
 | Also | AI-assisted testing, log analysis, blockchain and crypto projects |
 
-## 🛠 Early projects
+## 🛠 Before QA
 
-Python study and test-assignment projects after Yandex Practicum.
-
-| Project | What it is | Stack |
-|---|---|---|
-| [cash_machine](https://github.com/Leenominai/test_cash_machine) | Receipts API with PDF export and QR codes | Django, DRF, Jinja2, pdfkit |
-| [filemanager](https://github.com/Leenominai/test_picasso) | File upload with asynchronous processing | Django, DRF, Celery |
-| [team-platform](https://github.com/Leenominai/team-platform2) | Team, task and time management | Django, Docker |
-| ambassador_onboarding | Telegram bot for Yandex's ambassador programme (team project, closed source) | Aiogram, SQLAlchemy, Google API |
-
-All repositories are in the [Repositories](https://github.com/Leenominai?tab=repositories) tab.
+I studied Python backend development at Yandex Practicum: Django, DRF, Celery, Docker, PostgreSQL.
+That background helps me in API testing and reading service logs. Early projects are in [Repositories](https://github.com/Leenominai?tab=repositories).
 
 ## 📬 Contact
 
