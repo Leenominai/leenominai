@@ -12,7 +12,7 @@
 
 ## 👋 About me
 
-QA engineer with 3+ years of experience, currently leading a team on fintech and blockchain projects: crypto exchanges, P2P platforms, crypto wallets, blockchain games. I own the testing process and releases, from planning to launch, and specialise in complex web and mobile apps built on microservices.
+QA engineer with 3+ years of experience in fintech and blockchain: crypto exchanges, P2P platforms, crypto wallets, blockchain games. On my previous project I led a small QA team and took on part of the management work. I own the testing process and releases, from planning to launch, and specialise in complex web and mobile apps built on microservices.
 
 In 2026 I single-handedly built and released my own app, **Pettotec**. Now I look at quality from both sides: as a tester and as a product author.
 
