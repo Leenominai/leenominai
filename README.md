@@ -1,6 +1,6 @@
 <div align="center">
 
-# Alexander · QA Lead & Indie Developer
+# Aleksandr · QA Lead & Indie Developer
 
 **I test fintech and blockchain products. I also built and shipped my own mobile app — from idea to store.**
 
