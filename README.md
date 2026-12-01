@@ -25,7 +25,7 @@ In 2026 I single-handedly built and released my own app, **Pettotec**. Now I loo
 **A free, offline-first pet care app.** Medical records, vaccinations, feeding and medication reminders. No account, no ads, no internet required — all data stays on the device.
 
 [![RuStore](./assets/badges/rustore-en.svg)](https://www.rustore.ru/catalog/app/com.pettotec.app)
-[![Legal](./assets/badges/legal-en.svg)](https://leenominai.github.io/pet_app_legal/)
+[![Website](./assets/badges/website-en.svg)](https://leenominai.github.io/pet_app_legal/)
 
 - **Role:** everything — product, Figma design, development, testing, legal documents, store publishing and support
 - **Stack:** Flutter · Dart 3 · Drift (SQLite) · Provider · local notifications · fl_chart

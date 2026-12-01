@@ -25,7 +25,7 @@ QA-инженер с трёхлетним опытом в финтех- и бл�
 **Бесплатное оффлайн-приложение для заботы о домашних животных.** Медкарта, прививки, кормление и лекарства с напоминаниями. Без аккаунта, без рекламы, без интернета — все данные остаются на телефоне.
 
 [![RuStore](./assets/badges/rustore-ru.svg)](https://www.rustore.ru/catalog/app/com.pettotec.app)
-[![Legal](./assets/badges/legal-ru.svg)](https://leenominai.github.io/pet_app_legal/)
+[![Сайт](./assets/badges/website-ru.svg)](https://leenominai.github.io/pet_app_legal/ru/)
 
 - **Роль:** всё сам — идея и продукт, дизайн в Figma, разработка, тесты, юридические документы, публикация и поддержка
 - **Стек:** Flutter · Dart 3 · Drift (SQLite) · Provider · local notifications · fl_chart
